@@ -1,0 +1,28 @@
+services:
+  db:
+    image: postgres:15-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: tasks_user
+      POSTGRES_PASSWORD: tasks_pass
+      POSTGRES_DB: tasks_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  web:
+    build: .
+    depends_on:
+      - db
+    environment:
+      DATABASE_URL: postgresql+psycopg2://tasks_user:tasks_pass@db:5432/tasks_db
+      FLASK_APP: manage.py
+      FLASK_ENV: development
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./:/app
+
+volumes:
+  pgdata:
