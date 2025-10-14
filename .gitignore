@@ -1,0 +1,57 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Baza SQLite
+*.sqlite3
+*.db
+
+# Pliki konfiguracyjne i logi
+*.log
+*.pot
+*.mo
+
+# PyCharm
+.idea/
+*.iml
+
+# Systemowe
+.DS_Store
+Thumbs.db__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Baza SQLite
+*.sqlite3
+*.db
+
+# Pliki konfiguracyjne i logi
+*.log
+*.pot
+*.mo
+
+# PyCharm
+.idea/
+*.iml
+
+# Systemowe
+.DS_Store
+Thumbs.db
